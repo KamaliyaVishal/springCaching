@@ -242,14 +242,3 @@ abstraction; only configuration changes.
 
 ---
 
-## 10. Suggested Improvements to This Code
-
-1. Evict or refresh the `getAllStudentsList()` entry on every create,
-   update, and delete (§6).
-2. Move `CACHE_NAME` to `application.yml`/a constants class rather than
-   an instance field, since it's effectively a compile-time constant.
-3. Consider a dedicated cache name for the list vs. individual students,
-   so `allEntries = true` on writes doesn't need to wipe single-student
-   entries too.
-4. Add `unless`/`condition` guards if `null` or error-like responses
-   should never be cached.
