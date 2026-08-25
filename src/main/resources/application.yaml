@@ -1,6 +1,6 @@
 spring:
   application:
-    name: springCaching
+    name: Spring-Caching
 
 # PostgreSQL Database Connection Settings
   datasource:
